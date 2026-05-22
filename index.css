@@ -1,0 +1,242 @@
+/* body {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(rgb(255, 243, 249), rgb(255, 241, 247), rgb(247, 196, 216), rgb(230, 161, 189), rgb(206, 111, 153));
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: rgb(210, 79, 136);
+}
+
+video {
+    width: 100%;
+    border: 2px solid #ffff;
+    border-radius: 10px;
+    transform: scale(-1, 1);
+}
+
+canvas {
+    width: 200px;
+    margin-top: 10px;
+    border-radius: 10px;
+    margin-left: 15px;
+}
+
+button {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    width: 100px;
+    height: 50px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(196, 100, 141);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 1.3s ease;
+}
+
+button:hover {
+    background-color: rgb(196, 100, 141);
+    color: #ffff;
+    transform: scale(1.1);
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+    font-family: 'Cormorant Garamond', serif;
+    text-align: center;
+    padding: 40px;
+    background: radial-gradient(circle at top, rgba(255,255,255,0.7), transparent 40%),
+    linear-gradient(
+        135deg,
+        #f8f1e7,
+        #f5e7dc,
+        #efd7c7,
+        #e8c7b8,
+        #ddb3a0
+    );
+
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+
+.container {
+    max-width: 750px;
+    margin: 0 auto;
+
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 30px;
+    padding: 40px;
+    box-shadow:
+    0 10px 40px rgba(95, 56, 40, 0.15),
+    inset 0 1px 1px rgba(255,255,255,0.7);
+    position: relative;
+}
+
+
+.container::before {
+    content: "";
+    position: absolute;
+    inset: 10px;
+    border-radius: 22px;
+    border: 1px solid rgba(255,255,255,0.35);
+    pointer-events: none;
+}
+
+h1 {
+    color: #7a4d3a;
+
+    font-size: 55px;
+    letter-spacing: 6px;
+    margin-bottom: 30px;
+    text-shadow:
+    0 2px 10px rgba(255,255,255,0.8),
+    0 2px 15px rgba(122,77,58,0.2);
+    font-weight: lighter;
+}
+
+
+
+
+
+video {
+    width: 100%;
+    border: 4px solid rgba(255,255,255,0.7);
+    border-radius: 25px;
+    transform: scale(-1, 1);
+    
+    box-shadow:
+    0 10px 35px rgba(0,0,0,0.15),
+    0 0 0 8px rgba(255,255,255,0.15);
+    transition: 0.4s ease;
+}
+
+
+video:hover {
+    transform: scale(-1,1) scale(1.01);
+}
+
+
+canvas {
+    width: 220px;
+    margin-top: 25px;
+    border-radius: 20px;
+    margin-left: 15px;
+
+    
+    border: 6px solid rgba(255,255,255,0.6);
+    background: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    transition: 0.4s ease;
+}
+
+canvas:hover {
+    transform: translateY(-8px) scale(1.03);
+}
+
+
+button {
+    margin-top: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    width: 160px;
+    height: 58px;
+    background:
+    linear-gradient(
+        135deg,
+        #fff9f5,
+        #f1d4c5
+    );
+    color: #7a4d3a;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+
+    margin-inline: 10px;
+    letter-spacing: 1px;
+    box-shadow:
+    0 6px 18px rgba(122,77,58,0.18),
+    inset 0 1px 1px rgba(255,255,255,0.8);
+    border: 1px solid rgba(255,255,255,0.6);
+}
+
+button:hover {
+    background:
+    linear-gradient(
+        135deg,
+        #c98d74,
+        #b9785e
+    );
+    color: white;
+    transform: translateY(-5px) scale(1.04);
+
+    box-shadow:
+    0 12px 25px rgba(122,77,58,0.28);
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.photos {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.photos canvas:nth-child(odd) {
+    transform: rotate(-2deg);
+}
+
+.photos canvas:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+
+
+
+
+#flash{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: white;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 999;
+    transition: opacity 0.15s;
+}
+
+#flash.ativo{
+    opacity: 0.9;
+}

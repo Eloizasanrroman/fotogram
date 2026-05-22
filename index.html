@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotogram</title>
+    <link rel="stylesheet" href="index.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>TIRE SUA SELFIE</h1>
+        <video id="camera" autoplay playsinline muted></video>
+        <div id="flash"></div>
+        <div class="buttons">
+            <button onclick="capturarPhoto('normal')">Normal</button>
+            <button onclick="capturarPhoto('cinza')">Efeito Cinza</button>
+            <button onclick="capturarPhoto('antiga')">Efeito Antiga</button>
+            <button onclick="capturarPhoto('desfoque')">Desfoque</button>
+            <button onclick="capturarPhoto('brilho')">Efeito Brilho</button>
+            <button onclick="capturarPhoto('saturacao')">Efeito Saturação</button>
+            <button onclick="capturarPhoto('inverter')">Efeito Inverter</button>
+            <button onclick="capturarPhoto('opacity')">Opacidade</button>
+
+            <button onclick="capturarPhoto('coroa')">Coroa</button>
+            <button onclick="capturarPhoto('oculos')">Óculos</button>
+            <button onclick="capturarPhoto('laco')">Laço</button>
+            <button onclick="capturarPhoto('chapeu')">Chapéu</button>
+            <button onclick="capturarPhoto('coelho')">Orelha de Coelho</button>
+        </div>
+    </div>
+
+    <br/><br/>
+
+    <div id="photos" class="photos"></div>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+<script src="index.js"></script>
+</html>
